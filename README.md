@@ -1,4 +1,4 @@
-# NexusCare AI — Functional AutoGen Multi-Agent Customer Care
+# SMART AGENT HUB — Functional AutoGen Multi-Agent Customer Care
 
 This version uses functions for all project-defined creation, orchestration,
 memory, state and routing logic. It defines no custom application classes.
